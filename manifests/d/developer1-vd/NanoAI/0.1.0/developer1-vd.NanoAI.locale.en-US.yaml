@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: developer1-vd.NanoAI
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: developer1-vd
+PublisherUrl: https://github.com/developer1-vd
+PackageName: Nano.AI
+PackageUrl: https://github.com/developer1-vd/Nano.AI
+License: GPL-3.0
+LicenseUrl: https://github.com/developer1-vd/Nano.AI/blob/main/LICENSE
+ShortDescription: A tiny Siri-style desktop AI assistant for Claude, OpenAI, Gemini or your own local LLM
+Description: |-
+  Nano.AI is a small desktop AI assistant. Connect a model provider (Claude, OpenAI or Gemini),
+  sign in with a Google account, or point it at any local LLM through a command. Includes an
+  optional voice mode and a plugin launcher for the Servo coding assistant.
+Moniker: nano-ai
+Tags:
+- ai
+- assistant
+- chatbot
+- claude
+- gemini
+- llm
+- openai
+- rust
+ReleaseNotesUrl: https://github.com/developer1-vd/Nano.AI/releases/tag/v0.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
